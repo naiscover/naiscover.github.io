@@ -7,8 +7,8 @@
   <title>nai's portfolio</title>
   <meta name="description" content="Projects and notes from nai, a software development student who builds data pipelines, web apps and Java backends.">
   <link rel="icon" href="images/towa1.jpg">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="typing.js?v=2" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="typing.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">skip to content</a>
@@ -24,7 +24,7 @@
         <li><a href="index.html" aria-current="page">home</a></li>
         <li><a href="projects.html">projects</a></li>
         <li><a href="about.html">about</a></li>
-        <li><a href="songs.html">peak songs</a></li>
+        <li><a href="edits.html">edits</a></li>
         </ul>
       </nav>
     </div>
@@ -33,7 +33,7 @@
   <main id="main">
     <img class="hero-img" src="images/header.jpg" alt="Hololive fan art of four girls in a sunny classroom" width="1500" height="959">
 
-    <h1 class="typing">hi, i'm nai</h1>
+    <h1 class="typing">nai's portfolio</h1>
     <p class="lead">I'm a software development student. I like building things end to end: pulling in data, storing it properly, and putting something usable on top of it.</p>
     <ul class="socials">
       <li><a href="mailto:ivantieu109@gmail.com"><img src="icons/email.svg" alt="Email"></a></li>
@@ -43,6 +43,7 @@
     <section aria-labelledby="now">
       <h2 id="now">right now</h2>
       <ul class="plain-list">
+        <li>Building a tool that converts legacy Oracle SQL to modern cloud databases and checks the results still match.</li>
         <li>Building a job market tracker that collects postings daily and uses SQL to see which skills employers ask for.</li>
         <li>Finishing a team Java project: an equipment booking and lending system.</li>
         <li>Looking for a co-op placement in software or data engineering.</li>
@@ -53,16 +54,16 @@
       <h2 id="picks">some things i've made</h2>
       <div class="compact">
         <article class="project">
+          <h3><a href="projects.html#legacy-sql-migrator">legacy sql migrator</a></h3>
+          <p class="muted">Converts Oracle SQL to DuckDB and Snowflake and checks the results match.</p>
+        </article>
+        <article class="project">
           <h3><a href="projects.html#job-market-tracker">job market tracker</a></h3>
           <p class="muted">Daily job posting pipeline in Python and PostgreSQL.</p>
         </article>
         <article class="project">
           <h3><a href="projects.html#towas-whiteboards">towa's whiteboards</a></h3>
           <p class="muted">Real-time collaborative whiteboard with rooms, live cursors and chat.</p>
-        </article>
-        <article class="project">
-          <h3><a href="projects.html#mymobility">mymobility</a></h3>
-          <p class="muted">Bilingual wheelchair accessibility guide built to WCAG 2.1 AAA.</p>
         </article>
       </div>
       <a class="more-link" href="projects.html">see all projects</a>

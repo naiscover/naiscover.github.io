@@ -348,40 +348,45 @@ p {
   color: var(--muted);
 }
 
-/* ---------- songs ---------- */
-.video-gallery {
+/* ---------- edits ---------- */
+.edit-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border: 0;
+  border-radius: 12px;
+  background-color: var(--surface);
+}
+
+.latest-edit {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 32px;
+  grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+  gap: 40px;
+  align-items: end;
   margin-top: 40px;
 }
 
-.video-item a {
-  display: block;
-  color: var(--text);
+.latest-edit .edit-player {
+  box-shadow: var(--glow);
 }
 
-.video-item img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(138, 138, 138, 0.5);
-  transition: transform 0.3s ease;
+.latest-edit h2 {
+  font-size: 26px;
+  color: var(--accent);
 }
 
-.video-item a:hover img {
-  transform: scale(0.98);
+.edit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 32px 24px;
 }
 
-.video-item p {
-  margin-top: 12px;
+.edit {
+  margin: 0;
 }
 
-.side-img {
-  width: 400px;
-  border-radius: 20px;
-  margin-top: 48px;
+.edit figcaption {
+  margin-top: 10px;
 }
 
 /* ---------- footer ---------- */
@@ -444,6 +449,16 @@ p {
 
   .hero-img {
     border-radius: 14px;
+  }
+
+  .latest-edit {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .edit-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 12px;
   }
 
   .skills {
