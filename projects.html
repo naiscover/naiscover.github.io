@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>projects | nai's portfolio</title>
-  <meta name="description" content="Projects by nai: a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
+  <meta name="description" content="Projects by nai: a legacy SQL migration tool, a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
   <link rel="icon" href="images/towa1.jpg">
   <link rel="stylesheet" href="style.css?v=2">
   <script src="typing.js?v=2" defer></script>
@@ -35,6 +35,19 @@
     <p class="lead">Things I've built on my own and with teams, newest first. Code for most of them is on GitHub.</p>
 
     <section>
+      <article class="project" id="legacy-sql-migrator">
+        <h2>legacy sql migrator</h2>
+        <p class="project-when">2026</p>
+        <p>Converts legacy Oracle SQL to DuckDB and Snowflake, then checks each conversion by running it and comparing the rows with what the original returned.</p>
+        <ul>
+          <li>Custom conversion rules for what sqlglot gets wrong, like Oracle's (+) outer join, which a plain conversion turns into an inner join that silently drops rows.</li>
+          <li>Compares results value by value, including NULLs and row order, and flags legacy queries whose output was never well defined.</li>
+          <li>Documents every rule with before-and-after examples and known limits.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> Python, SQL, sqlglot, DuckDB, pytest, GitHub Actions.</p>
+        <p class="project-links"><a href="https://github.com/naiscover/legacy-sql-migrator">view code</a></p>
+      </article>
+
       <article class="project" id="job-market-tracker">
         <h2>job market tracker</h2>
         <p class="project-when">2026, in progress</p>
