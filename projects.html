@@ -1,75 +1,109 @@
-<!-- nai -->
-<!-- projects page -->
-
 <!DOCTYPE html>
+<!-- nai's portfolio: projects.html -->
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>nai's portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>projects | nai's portfolio</title>
+  <meta name="description" content="Projects by nai: a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
+  <link rel="icon" href="images/towa1.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="typing.js" defer></script>
 </head>
 <body>
-  <!-- FIXED ELEMENTS -->
-  <!-- Navigation Bar -->
-  <nav class="top-nav">
-    <a href="index.html">HOME</a>
-    <a href="projects.html">PEAK SONGS</a>
-  </nav>
-  
-  <!-- Towa's Channel -->
-  <div class="circle-button-wrapper">
-    <a href="https://www.youtube.com/@TokoyamiTowa" class="circle-button">
-      <img src="images/towa1.jpg" alt="Towa's Channel">
-    </a>
-    <p class="circle-button-label">nai's portfolio</p>
-  </div>
+  <a class="skip-link" href="#main">skip to content</a>
 
-  <!-- Header IMG -->
-  <div class="fade-in">
-    <img src="images/header.jpg" alt="Nai Profile" class="profile-img">
-  </div>
-
-  <!-- Title -->
-  <h1 class="typing">peak songs??</h1>
-  <script src="typing.js" defer></script>
-
-  <!-- Description -->
-  <p class="description">place holders for actual projects</p>
-
-  <!-- VIDEOS -->
-  <div class="video-gallery">
-    <!-- FAKE HEART -->
-    <div class="video-item">
-      <a href="https://www.youtube.com/watch?v=yspJ9xmGRfw" target="_blank">
-        <img src="https://img.youtube.com/vi/yspJ9xmGRfw/maxresdefault.jpg" alt="FAKE HEART Cover">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/towa1.jpg" alt="">
+        <span>nai's portfolio</span>
       </a>
-      <p>【COVER】FAKE HEART / Takanashi Kiara x La+ Darknesss</p>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="projects.html" aria-current="page">projects</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="songs.html">peak songs</a></li>
+        </ul>
+      </nav>
     </div>
-    
-    <!-- BUNNY GIRL -->
-    <div class="video-item">
-      <a href="https://www.youtube.com/watch?v=f7PhrnJWuuY" target="_blank">
-        <img src="https://img.youtube.com/vi/f7PhrnJWuuY/maxresdefault.jpg" alt="Bunny Girl Cover">
-      </a>
-      <p>Bunny Girl / にゃんぐこーん「猫又おかゆ＆白上フブキ」(cover)</p>
-    </div>
+  </header>
 
-    <!-- JINSEI GAMEOVER -->
-    <div class="video-item">
-      <a href="https://www.youtube.com/watch?v=OUw1-22M3Tw" target="_blank">
-        <img src="https://img.youtube.com/vi/OUw1-22M3Tw/maxresdefault.jpg" alt="Jinsei Gameover">
-      </a>
-      <p>人生オーバー / FLOW GLOW(cover) 【harha/歌ってみた】</p>
-    </div>
+  <main id="main">
+    <h1 class="typing">projects</h1>
+    <p class="lead">Things I've built on my own and with teams, newest first. Code for most of them is on GitHub.</p>
 
-    <!-- ORACLE -->
-    <div class="video-item">
-      <a href="https://www.youtube.com/watch?v=2ILWn-YyzTQ" target="_blank">
-        <img src="https://img.youtube.com/vi/2ILWn-YyzTQ/maxresdefault.jpg" alt="Jinsei Gameover">
-      </a>
-      <p>おらくる / 天音かなた(official)</p>
+    <section>
+      <article class="project" id="job-market-tracker">
+        <h2>job market tracker</h2>
+        <p class="project-when">2026, in progress</p>
+        <p>A data pipeline that collects software job postings every day, stores them in PostgreSQL and uses SQL to track which skills employers ask for and what they pay.</p>
+        <ul>
+          <li>Keeps each day's raw API response, so the data can be reprocessed when the cleaning logic changes.</li>
+          <li>Parses salary ranges, extracts skills into a many-to-many schema and skips postings it has already loaded.</li>
+          <li>Answers questions with window functions: top skills, salary by skill, week-over-week demand.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> Python, PostgreSQL, SQL, pytest. AWS deployment (Lambda, EventBridge, S3, RDS) planned.</p>
+        <p class="project-links"><a href="https://github.com/naiscover/job-market-tracker">view code</a></p>
+      </article>
+
+      <article class="project" id="lending-system">
+        <h2>equipment lending system</h2>
+        <p class="project-when">2026, team project</p>
+        <p>A multi-module Java system for booking and lending equipment, built by a team of five with branch-per-task pull requests and CI checks before every merge.</p>
+        <ul>
+          <li>Wrote the loan ledger and set up the project's CI pipeline.</li>
+          <li>Added seeded model tests for the ledger and the reservation queue.</li>
+          <li>Wrote an end-to-end test covering the service, JSON storage and CLI, including a restart that reloads saved state.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> Java, JUnit, GitHub Actions.</p>
+      </article>
+
+      <article class="project" id="towas-whiteboards">
+        <h2>towa's whiteboards</h2>
+        <p class="project-when">2026</p>
+        <p>A real-time collaborative whiteboard you can host yourself. Create a room, share the link and draw together with live cursors, chat, shapes and undo.</p>
+        <ul>
+          <li>Per-user undo and redo that only touches your own strokes, even after reconnecting.</li>
+          <li>Rooms can be password protected, capped in size and set to delete themselves after 1 to 30 days.</li>
+          <li>Strokes drawn while offline are re-sent when the connection comes back.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> Node.js, Express, Socket.IO, HTML Canvas. No framework or build step.</p>
+        <p class="project-links"><a href="https://github.com/naiscover/Towas-Whiteboard">view code</a></p>
+      </article>
+
+      <article class="project" id="mymobility">
+        <h2>mymobility</h2>
+        <p class="project-when">2026</p>
+        <p>A guide to wheelchairs, mobility and inclusive design, built to meet WCAG 2.1 Level AAA.</p>
+        <ul>
+          <li>Toolbar for text size, high contrast, a dyslexia-friendly font, reduced motion and colour blindness simulation.</li>
+          <li>Full English and French translation, with preferences saved between visits.</li>
+          <li>Keyboard navigation throughout, skip links and contrast of at least 7:1.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> HTML, CSS, JavaScript.</p>
+        <p class="project-links"><a href="https://github.com/naiscover/MyMobility">view code</a></p>
+      </article>
+
+      <article class="project" id="carswiper">
+        <h2>carswiper</h2>
+        <p class="project-when">2025, team project</p>
+        <p>A swipe-based way to find a car to rent, with sign up, login, profiles, reviews and booking confirmation. Planned with user stories and design docs reviewed through pull requests.</p>
+        <p class="project-stack"><strong>built with</strong> React, React Router, Vite.</p>
+        <p class="project-links"><a href="https://github.com/naiscover/G5-CarSwiper">view code</a></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>© 2026 nai</p>
+      <ul class="socials">
+        <li><a href="mailto:ivantieu109@gmail.com"><img src="icons/email.svg" alt="Email"></a></li>
+        <li><a href="https://github.com/naiscover"><img src="icons/github.svg" alt="GitHub"></a></li>
+      </ul>
     </div>
-  </div>
+  </footer>
 </body>
 </html>
