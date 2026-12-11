@@ -1,55 +1,82 @@
-<!-- nai -->
-<!-- main page -->
-
 <!DOCTYPE html>
+<!-- nai's portfolio: index.html -->
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>nai's portfolio</title>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="description" content="Projects and notes from nai, a software development student who builds data pipelines, web apps and Java backends.">
+  <link rel="icon" href="images/towa1.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="typing.js" defer></script>
 </head>
 <body>
-  <!-- FIXED ELEMENTS -->
-  <!-- Navigation Bar -->
-  <nav class="top-nav">
-    <a href="index.html">HOME</a>
-    <a href="projects.html">PEAK SONGS</a>
-  </nav>
+  <a class="skip-link" href="#main">skip to content</a>
 
-  <!-- Towa's Channel -->
-  <div class="circle-button-wrapper">
-    <a href="https://www.youtube.com/@TokoyamiTowa" class="circle-button">
-      <img src="images/towa1.jpg" alt="Towa's Channel">
-    </a>
-    <p class="circle-button-label">nai's portfolio</p>
-  </div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/towa1.jpg" alt="">
+        <span>nai's portfolio</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html" aria-current="page">home</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><a href="songs.html">peak songs</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-  <!-- Header IMG -->
-  <div class="fade-in">
-    <img src="images/header.jpg" alt="Nai Profile" class="profile-img">
-  </div>
+  <main id="main">
+    <img class="hero-img" src="images/header.jpg" alt="Hololive fan art of four girls in a sunny classroom" width="1500" height="959">
 
-  <!-- Title -->
-  <h1 class="typing">homepage</h1>
-  <script src="typing.js" defer></script>
+    <h1 class="typing">hi, i'm nai</h1>
+    <p class="lead">I'm a software development student. I like building things end to end: pulling in data, storing it properly, and putting something usable on top of it.</p>
+    <ul class="socials">
+      <li><a href="mailto:ivantieu109@gmail.com"><img src="icons/email.svg" alt="Email"></a></li>
+      <li><a href="https://github.com/naiscover"><img src="icons/github.svg" alt="GitHub"></a></li>
+    </ul>
 
-  <!-- Socials -->
-  <div class="social-buttons">
-    <a href="mailto:ivantieu109@gmail.com" class="social-button">
-      <img src="icons/email-icon.svg" alt="Email">
-    </a>
+    <section aria-labelledby="now">
+      <h2 id="now">right now</h2>
+      <ul class="plain-list">
+        <li>Building a job market tracker that collects postings daily and uses SQL to see which skills employers ask for.</li>
+        <li>Finishing a team Java project: an equipment booking and lending system.</li>
+        <li>Looking for a co-op placement in software or data engineering.</li>
+      </ul>
+    </section>
 
-    <a href="https://github.com/naiscover" class="social-button">
-      <img src="icons/github icon.svg" alt="Github">
-    </a>
-  </div>
+    <section aria-labelledby="picks">
+      <h2 id="picks">some things i've made</h2>
+      <div class="compact">
+        <article class="project">
+          <h3><a href="projects.html#job-market-tracker">job market tracker</a></h3>
+          <p class="muted">Daily job posting pipeline in Python and PostgreSQL.</p>
+        </article>
+        <article class="project">
+          <h3><a href="projects.html#towas-whiteboards">towa's whiteboards</a></h3>
+          <p class="muted">Real-time collaborative whiteboard with rooms, live cursors and chat.</p>
+        </article>
+        <article class="project">
+          <h3><a href="projects.html#mymobility">mymobility</a></h3>
+          <p class="muted">Bilingual wheelchair accessibility guide built to WCAG 2.1 AAA.</p>
+        </article>
+      </div>
+      <a class="more-link" href="projects.html">see all projects</a>
+    </section>
+  </main>
 
-  <!-- Description -->
-  <p class="description">place for my projects, current use is for Hololive, i will replace when i 
-    actually make stuff (no guarantee(replacing the hololive part i mean))</p>
-
-  <!-- abune suipiss -->
-  <img src="images/susi.jpg" alt="suiseing" class="desc-img">
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <p>© 2026 nai</p>
+      <ul class="socials">
+        <li><a href="mailto:ivantieu109@gmail.com"><img src="icons/email.svg" alt="Email"></a></li>
+        <li><a href="https://github.com/naiscover"><img src="icons/github.svg" alt="GitHub"></a></li>
+      </ul>
+    </div>
+  </footer>
 </body>
 </html>
