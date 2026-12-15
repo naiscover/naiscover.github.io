@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>projects | nai's portfolio</title>
-  <meta name="description" content="Projects by nai: a legacy SQL migration tool, a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
+  <meta name="description" content="Projects by nai: two interactive fan sites, a legacy SQL migration tool, a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
   <link rel="icon" href="images/towa1.jpg">
   <link rel="stylesheet" href="style.css?v=3">
   <script src="typing.js?v=3" defer></script>
@@ -35,6 +35,32 @@
     <p class="lead">Things I've built on my own and with teams, newest first. Code for most of them is on GitHub.</p>
 
     <section>
+      <article class="project" id="bocchi-website">
+        <h2>kessoku band rehearsal room</h2>
+        <p class="project-when">2026</p>
+        <p>A Bocchi the Rock! fan site styled like a photocopied gig flyer, where you can pick up each band member's instrument in 3D and play it.</p>
+        <ul>
+          <li>Guitars, bass and drum kit modelled in three.js, with several body shapes traced from reference photos.</li>
+          <li>Click a string to fret a note, drag across the strings to strum, or play from the keyboard.</li>
+          <li>All sound is synthesized in the browser with the Web Audio API, with no recorded samples.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> React, Vite, three.js, GSAP, Lenis, Web Audio API.</p>
+        <p class="project-links"><a href="https://naiscover.github.io/bocchi-website/">visit site</a><a href="https://github.com/naiscover/bocchi-website">view code</a></p>
+      </article>
+
+      <article class="project" id="towa-website">
+        <h2>tokoyami towa fan site</h2>
+        <p class="project-when">2026</p>
+        <p>A fan site for Tokoyami Towa of hololive, with her music videos, biography, timeline and posts.</p>
+        <ul>
+          <li>Full-screen hero with colour and monochrome bands that follow the cursor, plus a 3D gallery ring.</li>
+          <li>Music page that plays her official videos full-screen with a custom playbar and a title that fills in as the song plays.</li>
+          <li>Side-scrolling timeline of her milestones, and a halftone portrait you can print with the cursor.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> React, Vite, GSAP, Lenis, React Bits.</p>
+        <p class="project-links"><a href="https://naiscover.github.io/towa-website/">visit site</a><a href="https://github.com/naiscover/towa-website">view code</a></p>
+      </article>
+
       <article class="project" id="legacy-sql-migrator">
         <h2>legacy sql migrator</h2>
         <p class="project-when">2026</p>
