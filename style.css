@@ -206,11 +206,12 @@ p {
 .hero-img {
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 5 / 2;
   object-fit: cover;
+  object-position: center 0%;
   border-radius: 20px;
   box-shadow: var(--glow);
-  margin-bottom: 40px;
+  margin-top: 32px;
   animation: fade-in 1s ease-out both;
 }
 
@@ -302,6 +303,12 @@ p {
   display: flex;
   gap: 24px;
   margin: 0;
+}
+
+.project-note {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 8px 0 0;
 }
 
 .project ul:not(.plain-list) {
