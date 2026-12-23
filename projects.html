@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>projects | nai's portfolio</title>
-  <meta name="description" content="Projects by nai: two interactive fan sites, a legacy SQL migration tool, a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
+  <meta name="description" content="Projects by nai: a hand-sign duel game, a sushi restaurant demo site, two interactive fan sites, a legacy SQL migration tool, a job market data pipeline, a real-time whiteboard, an accessibility site, a Java lending system and a React car rental app.">
   <link rel="icon" href="images/towa1.jpg">
   <link rel="stylesheet" href="style.css?v=3">
   <script src="typing.js?v=3" defer></script>
@@ -35,6 +35,32 @@
     <p class="lead">Things I've built on my own and with teams, newest first. Code for most of them is on GitHub.</p>
 
     <section>
+      <article class="project" id="lantern-duel">
+        <h2>lantern duel</h2>
+        <p class="project-when">2026</p>
+        <p>A pixel art magic duel you play with hand signs on a webcam, or with buttons or keys. Play the computer, a friend beside you or someone online.</p>
+        <ul>
+          <li>Reads hand signs from 21 tracked points per hand. Video stays in the browser and is never uploaded.</li>
+          <li>Online matchmaking by rating with a seasonal leaderboard and no sign-up.</li>
+          <li>The server runs every online match and keeps both picks secret until the reveal. Dropped players reconnect by themselves.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> JavaScript, HTML Canvas, Vite, MediaPipe, Cloudflare Workers, Durable Objects, SQLite, Python.</p>
+        <p class="project-links"><a href="https://naiscover.github.io/lantern-duel/">play it</a><a href="https://github.com/naiscover/lantern-duel">view code</a></p>
+      </article>
+
+      <article class="project" id="sushi-website">
+        <h2>hitofude sushi counter</h2>
+        <p class="project-when">2026</p>
+        <p>A demo website for a made-up sushi restaurant, designed around black ink brushwork on a white page.</p>
+        <ul>
+          <li>Brush strokes drawn bristle by bristle on canvas, so they run dry like real ink, and WebGL ink effects on the images.</li>
+          <li>Menu on hanging wooden boards, plus a seasonal board that changes every month.</li>
+          <li>Reservation page with a choice of day and seating, and an English and Japanese switch. Bookings are a demo, so nothing is sent.</li>
+        </ul>
+        <p class="project-stack"><strong>built with</strong> React, Vite, GSAP, Lenis, WebGL, HTML Canvas, React Bits.</p>
+        <p class="project-links"><a href="https://naiscover.github.io/sushi-website/">visit site</a><a href="https://github.com/naiscover/sushi-website">view code</a></p>
+      </article>
+
       <article class="project" id="bocchi-website">
         <h2>kessoku band rehearsal room</h2>
         <p class="project-when">2026</p>
